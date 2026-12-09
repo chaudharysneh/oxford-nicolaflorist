@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} ^(www\.)?fleurdelisflorist\.co\.uk$ [NC]
+RewriteRule ^(.*)$ https://fleurdelisflorist.co.uk/$1 [L,R=301]
+</IfModule>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+### WWW & HTTPS
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

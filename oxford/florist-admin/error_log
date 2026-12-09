@@ -1,0 +1,241 @@
+[07-Apr-2026 11:03:44 Europe/London] PHP Deprecated:  Creation of dynamic property Login::$conn is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/class-login.php on line 8
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 11:08:55 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 11:09:32 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 11:25:05 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$default_ipp is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 26
+[07-Apr-2026 11:25:05 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$start_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 48
+[07-Apr-2026 11:25:05 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$end_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 49
+[07-Apr-2026 11:25:05 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 58
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 11:25:42 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 11:26:07 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 10
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 10
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 11
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 11
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 12
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 12
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 13
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 13
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 14
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 14
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 15
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 15
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 16
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 16
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 17
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 17
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 18
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 18
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 19
+[07-Apr-2026 11:42:46 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 19
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 11:44:15 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 10
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 10
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 11
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 11
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 12
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 12
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 13
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 13
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 14
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 14
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 15
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 15
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 16
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 16
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 17
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 17
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 18
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 18
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 19
+[07-Apr-2026 11:47:53 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-slider.php on line 19
+[07-Apr-2026 11:50:02 Europe/London] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'fleur_flor'@'localhost' (using password: YES) in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php:27
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php(27): PDO->__construct()
+#1 /home/ixkw89ysvp6i/public_html/florist-admin/api-social-media.php(20): ConnectDb->__construct()
+#2 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php on line 27
+[07-Apr-2026 11:50:03 Europe/London] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'fleur_flor'@'localhost' (using password: YES) in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php:27
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php(27): PDO->__construct()
+#1 /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php(2): ConnectDb->__construct()
+#2 /home/ixkw89ysvp6i/public_html/florist-admin/header.php(57): include_once('/home/ixkw89ysv...')
+#3 /home/ixkw89ysvp6i/public_html/florist-admin/all-slider.php(2): include_once('/home/ixkw89ysv...')
+#4 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php on line 27
+[07-Apr-2026 11:50:21 Europe/London] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'fleur_flor'@'localhost' (using password: YES) in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php:27
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php(27): PDO->__construct()
+#1 /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php(2): ConnectDb->__construct()
+#2 /home/ixkw89ysvp6i/public_html/florist-admin/header.php(57): include_once('/home/ixkw89ysv...')
+#3 /home/ixkw89ysvp6i/public_html/florist-admin/all-slider.php(2): include_once('/home/ixkw89ysv...')
+#4 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php on line 27
+[07-Apr-2026 11:50:21 Europe/London] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'fleur_flor'@'localhost' (using password: YES) in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php:27
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php(27): PDO->__construct()
+#1 /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php(37): ConnectDb->__construct()
+#2 /home/ixkw89ysvp6i/public_html/florist-admin/includes/class-login.php(7): ConnectDb::getInstance()
+#3 /home/ixkw89ysvp6i/public_html/florist-admin/login.php(5): Login->__construct()
+#4 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/florist-admin/includes/db.php on line 27
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 12:07:00 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 12:08:22 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$default_ipp is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 26
+[07-Apr-2026 12:08:22 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$start_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 48
+[07-Apr-2026 12:08:22 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$end_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 49
+[07-Apr-2026 12:08:22 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 58
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 12:08:37 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 12:10:14 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$default_ipp is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 26
+[07-Apr-2026 12:10:14 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$start_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 48
+[07-Apr-2026 12:10:14 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$end_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 49
+[07-Apr-2026 12:10:14 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 58
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 11
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 11
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 12
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 12
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 13
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 13
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 14
+[07-Apr-2026 12:10:22 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/edit-testimonial.php on line 14
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on false in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 60
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 61
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 62
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 63
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 64
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 65
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Undefined array key 0 in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 74
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_first_name" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 111
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_last_name" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 112
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "primary_address" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 113
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "secondary_address" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 114
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_first_name" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 115
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_county" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 116
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_country" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 117
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_postcode" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 118
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_phone" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 119
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Attempt to read property "user_emailid" on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 120
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 129
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 130
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 131
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 132
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 133
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 134
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 135
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 136
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 137
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 139
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 151
+[07-Apr-2026 12:41:04 Europe/London] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 151
+[07-Apr-2026 12:41:04 Europe/London] PHP Warning:  Trying to access array offset on null in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 153
+[07-Apr-2026 12:41:04 Europe/London] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/view-receipt.php on line 153
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 12:42:20 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 12:43:04 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$default_ipp is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 26
+[07-Apr-2026 12:43:04 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$start_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 48
+[07-Apr-2026 12:43:04 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$end_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 49
+[07-Apr-2026 12:43:04 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 58
+[07-Apr-2026 12:43:11 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$default_ipp is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 26
+[07-Apr-2026 12:43:11 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$start_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 48
+[07-Apr-2026 12:43:11 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$end_range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 49
+[07-Apr-2026 12:43:11 Europe/London] PHP Deprecated:  Creation of dynamic property Paginator::$range is deprecated in /home/ixkw89ysvp6i/public_html/florist-admin/includes/paginator.class.php on line 58
+[07-Apr-2026 12:45:45 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 12:45:45 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:45:45 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 12:45:45 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 12:45:45 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/product-orders.php on line 7
+[07-Apr-2026 12:45:45 Europe/London] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/ixkw89ysvp6i/public_html/florist-admin/product-orders.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/florist-admin/product-orders.php on line 19
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 13:21:51 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[07-Apr-2026 13:37:01 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[10-Apr-2026 14:59:46 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[10-Apr-2026 15:11:04 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[14-Apr-2026 17:05:02 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[14-Apr-2026 21:34:15 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[14-Apr-2026 21:43:20 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[14-Apr-2026 21:43:57 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  Undefined array key "user_name" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 23
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/top-bar.php on line 40
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  Undefined array key "user_level" in /home/ixkw89ysvp6i/public_html/florist-admin/left-menu.php on line 10
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  Undefined array key "shop_id" in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 7
+[14-Apr-2026 21:53:58 Europe/London] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ixkw89ysvp6i/public_html/florist-admin/upcoming-orders.php on line 356

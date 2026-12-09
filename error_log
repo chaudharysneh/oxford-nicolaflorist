@@ -1,0 +1,15 @@
+[01-Aug-2021 08:19:08 Europe/London] PHP Warning:  Use of undefined constant SMTP_HOST - assumed 'SMTP_HOST' (this will throw an Error in a future version of PHP) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/init.php on line 14
+[01-Aug-2021 08:19:08 Europe/London] PHP Warning:  Use of undefined constant SMTP_PORT - assumed 'SMTP_PORT' (this will throw an Error in a future version of PHP) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/init.php on line 14
+[01-Aug-2021 08:19:08 Europe/London] PHP Warning:  Use of undefined constant SMTP_UNAME - assumed 'SMTP_UNAME' (this will throw an Error in a future version of PHP) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/init.php on line 14
+[01-Aug-2021 08:19:08 Europe/London] PHP Warning:  Use of undefined constant SMTP_PWORD - assumed 'SMTP_PWORD' (this will throw an Error in a future version of PHP) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/init.php on line 14
+[01-Aug-2021 08:19:08 Europe/London] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'flower'@'localhost' (using password: YES) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/dbinfo.php:26
+Stack trace:
+#0 /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/dbinfo.php(26): PDO->__construct('mysql:host=loca...', 'flower', 'QAZxswedcVF123!', Array)
+#1 /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/dbinfo.php(34): ConnectDb->__construct()
+#2 /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/init.php(15): ConnectDb::getInstance()
+#3 /home/alloro1234/public_html/fleurdelisflorist.co.uk/header.php(3): include_once('/home/alloro123...')
+#4 /home/alloro1234/public_html/fleurdelisflorist.co.uk/login.php(1): include_once('/home/alloro123...')
+#5 {main}
+  thrown in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/dbinfo.php on line 26
+[01-Jul-2022 00:00:38 UTC] PHP Notice:  file(): read of 8192 bytes failed with errno=21 Is a directory in /home/alloro1234/public_html/fleurdelisflorist.co.uk/ssl-setup.php on line 1574
+[01-Jul-2022 00:00:38 UTC] PHP Notice:  file(): read of 8192 bytes failed with errno=21 Is a directory in /home/alloro1234/public_html/fleurdelisflorist.co.uk/ssl-setup.php on line 1574

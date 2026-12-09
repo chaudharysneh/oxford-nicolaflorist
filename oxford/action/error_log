@@ -1,0 +1,1 @@
+[27-Aug-2021 07:48:28 Europe/London] PHP Parse error:  syntax error, unexpected 'ADMIN_SMTP_HOST' (T_STRING) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/smtpmail/library.php on line 13

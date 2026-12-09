@@ -1,0 +1,1972 @@
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b6296909541834
+HTML Content Length: 8712
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Arun <br>
+                        Last Name: Prajapati <br>
+                        Address Line 1: A-21,Madhuvan Society,Chhaprabhatha Road,Amroli <br>
+                        Address Line 2:  <br>
+                        Town / City: Arun <br>
+                        County:  <br>
+                        Country: India <br>
+                        Post Code: 394120 <br>
+                        Telephone Number: 8155864683 <br>
+                        Email Address: arunfablead@gmail.com</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Arun<br>
+                        Last Name: Prajapati<br>
+                        Address Line 1: A-21,Madhuvan Society,Chhaprabhatha Road,Amroli<br>
+                        Address Line 2: <br>
+                        Town / City: Surat<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: 394120<br>
+                        Telephone Number: 8155864683<br>
+                        Email Address: arunfablead@gmail.com<br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 15-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 15-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">White Elegance</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:10%;" class="mono">£0</td>
+              </tr>
+                            <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Happy Anniv</a><br>
+                  Gift : Balloons </td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£4.99</td>
+                <td style="width:15%;" class="mono">£4.99</td>
+                <td style="width:10%;" class="mono">&nbsp;</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£7.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£67</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">sixty-seven&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£67</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : FFFF</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : FFFF</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b6296909541834
+HTML Content Length: 8712
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Arun <br>
+                        Last Name: Prajapati <br>
+                        Address Line 1: A-21,Madhuvan Society,Chhaprabhatha Road,Amroli <br>
+                        Address Line 2:  <br>
+                        Town / City: Arun <br>
+                        County:  <br>
+                        Country: India <br>
+                        Post Code: 394120 <br>
+                        Telephone Number: 8155864683 <br>
+                        Email Address: arunfablead@gmail.com</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Arun<br>
+                        Last Name: Prajapati<br>
+                        Address Line 1: A-21,Madhuvan Society,Chhaprabhatha Road,Amroli<br>
+                        Address Line 2: <br>
+                        Town / City: Surat<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: 394120<br>
+                        Telephone Number: 8155864683<br>
+                        Email Address: arunfablead@gmail.com<br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 15-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 15-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">White Elegance</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:10%;" class="mono">£0</td>
+              </tr>
+                            <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Happy Anniv</a><br>
+                  Gift : Balloons </td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£4.99</td>
+                <td style="width:15%;" class="mono">£4.99</td>
+                <td style="width:10%;" class="mono">&nbsp;</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£7.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£67</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">sixty-seven&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£67</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : FFFF</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : FFFF</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=5788332d7ed1b0
+HTML Content Length: 8583
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Clive <br>
+                        Last Name: Buckley <br>
+                        Address Line 1: 10 Ladymere Place, Ockford Road <br>
+                        Address Line 2: Ockford Road <br>
+                        Town / City: Clive <br>
+                        County:  <br>
+                        Country: United Kingdom <br>
+                        Post Code: GU7 1AH <br>
+                        Telephone Number: 07584072957 <br>
+                        Email Address: clive@firstofficehub.com</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Cath<br>
+                        Last Name: Rowley <br>
+                        Address Line 1: 2 Glen Island House<br>
+                        Address Line 2: Glen Island, Taplow<br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 0BN<br>
+                        Telephone Number: 07779 797797<br>
+                        Email Address: c@thyrowley.co.uk<br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 15-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 17-Apr-2026</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">White Elegance</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:15%;" class="mono">£0</td>
+                <td style="width:10%;" class="mono">£0</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£7.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£62</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">sixty-two&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£62</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : To my gorgeous CR, we have almost made it. It’s been the most amazing and incredible 23 months. You never ever cease to amaze me. You are the most incredible Mother and Grandmother. You are my best friend and soul mate. Even after almost 2 years we are still laughing together all the time. I love you to pieces and look forward to spending the rest of my life with you. Lots of love, Clive xxxx</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : </p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+REQUEST: Array
+(
+    [invoice] => https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+)
+
+Extracted URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+Attempting to fetch URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+file_get_contents result: SUCCESS
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+REQUEST: Array
+(
+    [invoice] => https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+)
+
+Extracted URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+Attempting to fetch URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+file_get_contents result: SUCCESS
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+REQUEST: Array
+(
+    [invoice] => https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b154db037bc76a
+)
+
+Extracted URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b154db037bc76a
+Attempting to fetch URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b154db037bc76a
+file_get_contents result: SUCCESS
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=b154db037bc76a
+HTML Content Length: 8269
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny.
+Hope you have a lovely day
+
+Lots of Love 
+
+Pete, Claire, Kate, Mike, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+
+URL: https://fleurdelisflorist.co.uk/florist-admin/pdf-format.php?order_id=db8b91cd6691bc
+HTML Content Length: 8272
+HTML Content: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<title>Print Invoice</title>
+<link href="https://fleurdelisflorist.co.uk/florist-admin/print/receipt_new.css" rel="stylesheet">
+</head>
+<body style="background:url(https://fleurdelisflorist.co.uk/florist-admin/images/FDL_letterhead.jpg) no-repeat; background-position:bottom center left; background-size:100% auto;">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+  <tr>
+    <td align="center" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="10" style="border-bottom:2px solid #ccc;">
+        <tr>
+          <td width="60%" align="left" valign="top"><img src="images/logoFleur.png" width="" height=""></td>
+          <td width="40%" align="right" valign="top" style="font:100% Raleway;"><p style="margin:0 0 15px;">28 King Street<br>
+              Maidenhead SL6 1EF</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">Telephone:</strong><br>
+              01628 675566<br>
+              01628 624903<br>
+              01628 776336</p>
+            <p style="margin:0 0 15px;"><strong style="color:#60bb46;">email:</strong> <a style="color:#000; text-decoration:none;" href="mailto:info@fleurdelisflorist.co.uk" target="_blank">info@fleurdelisflorist.co.uk</a><br>
+              <a style="color:#000; text-decoration:none;" href="https://www.fleurdelisflorist.co.uk" target="_blank">www.fleurdelisflorist.co.uk</a></p></td>
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+
+	  
+    <td align="left" valign="top" style="border-bottom:2px solid #ccc; padding-bottom:100px;">
+      <table class="heading" width="100%" cellspacing="0" cellpadding="0" border="0">
+        <tbody>
+          <tr>
+            <td width="50%" valign="top" align="left"><table class="borderBx" width="95%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Billing Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: pHqghUme <br>
+                        Last Name: pHqghUme <br>
+                        Address Line 1: 3137 Laguna Street <br>
+                        Address Line 2: 3137 Laguna Street <br>
+                        Town / City: pHqghUme <br>
+                        County: Berkshire <br>
+                        Country: pHqghUme <br>
+                        Post Code: 94102 <br>
+                        Telephone Number: 1 <br>
+                        Email Address: 1</p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+            <td width="50%" valign="top" align="right"><table class="borderBx" width="100%" cellspacing="10" cellpadding="10" border="0">
+                <tbody>
+                  <tr>
+                    <th style="padding:15px 25px;"> <h1 class="heading">Delivery Address</h1>
+                      <p style="font-size:70%; line-height:55px;">Name: Joan<br>
+                        Last Name: Orme<br>
+                        Address Line 1: 10 Napier Road<br>
+                        Address Line 2: <br>
+                        Town / City: MAIDENHEAD<br>
+                        County: <br>
+                        Country: <br>
+                        Post Code: SL6 5AW<br>
+                        Telephone Number: <br>
+                        Email Address: <br>
+                      </p>
+                    </th>
+                  </tr>
+                </tbody>
+              </table></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="padding:0;" valign="top" align="right"><div id="invoice_body">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                    <tr style="background:#eee;">
+                      <td style="width:33.33%;" align="left" valign="middle"><b style="color:#60bb46;">Order Date : 08-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="center" valign="middle"><b style="color:#60bb46;">Delivery Date : 09-Aug-2019</b></td>
+                      <td style="width:33.33%;" align="right" valign="middle"><b style="color:#60bb46;">Currency : GBP</b></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div></td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="content">
+        <div id="invoice_body">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr style="background:#eee;">
+                <td style="width:10%;"><b>Sl. No.</b></td>
+                <td style="width:35%;"><b>Product</b></td>
+                <td style="width:15%;"><b>Quantity</b></td>
+                <td style="width:15%; padding:0;"><b>Product Rate</b></td>
+                <td style="width:15%; padding:0;"><b>Gift Rate</b></td>
+                <td style="width:10%;"><b>Total</b></td>
+              </tr>
+            </tbody>
+          </table>
+          <table style="margin:0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+
+
+				
+              <tr>
+                <td style="width:10%;">1</td>
+                <td style="width:35%; text-align:left; padding-left:10px;">
+					<a target="_blank" href="#">Summer Adventures</a><br>
+                  Size : Standard</td>
+                <td class="mono" style="width:15%;">1</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:15%;" class="mono">£35.00</td>
+                <td style="width:10%;" class="mono">£35</td>
+              </tr>
+                            <tr>
+                <td colspan="4"></td>
+                <td>Shipping :</td>
+                <td class="mono">£6.00</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Discount :</td>
+                <td class="mono">0</td>
+              </tr>
+
+              <tr>
+                <td colspan="4"></td>
+                <td>Total :</td>
+                <td class="mono">£41</td>
+              </tr>
+
+
+
+            </tbody>
+
+
+          </table>
+        </div>
+        <div id="invoice_total"> Total Amount :
+          <table style="margin:5px 0 0;" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+              <tr>
+                <td style="text-align:left; padding-left:10px;">fourty-one&nbsp;only </td>
+                <td style="width:15%;">GBP</td>
+                <td style="width:15%;" class="mono">£41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:70%; padding:15px 20px; border:1px dotted #ccc; line-height:55px;"> Card Message : Happy Birthday, Nanny
+
+Hope you have a lovely day,
+
+Lots of Love,
+
+Claire, Kate, Mike, Pete, & Teddy</p>
+        <p style="font-size:70%; margin-top:25px; padding:15px 20px; border:1px dotted #ccc;"> Note to Florist : Please allow a little time for Joan to get to the door.</p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" height=""><table width="100%" border="0" cellspacing="0" cellpadding="10" style="margin-top:135px;">
+        <tr>
+          <td width="60%" align="left" valign="top">&nbsp;</td>
+          <td width="40%" align="right" valign="top" style="font:70% Raleway; line-height:55px;"><p style="margin:0 0 5px;">Siddhi Enterprises Ltd<br>
+              Company Number - 08097082<br>
+              VAT Number - 138587277</p></td>
+        </tr>
+      </table></td>
+  </tr>
+</table>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508285'},{'dcenter':'p3'},{'cp_id':'10899322'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+

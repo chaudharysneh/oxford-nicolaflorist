@@ -1,0 +1,16 @@
+[27-Aug-2021 07:48:28 Europe/London] PHP Parse error:  syntax error, unexpected 'ADMIN_SMTP_HOST' (T_STRING) in /home/alloro1234/public_html/fleurdelisflorist.co.uk/include/smtpmail/library.php on line 13
+[14-Apr-2026 15:07:56 Europe/London] PHP Fatal error:  Uncaught Exception: PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's Day', is_remind='1' WHERE id = '27077'' at line 1 in /home/ixkw89ysvp6i/public_html/include/dbinfo.php:251
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/include/dbinfo.php(251): PDOStatement->execute()
+#1 /home/ixkw89ysvp6i/public_html/action/checkout-login.php(55): ConnectDb->updateRow()
+#2 {main} in /home/ixkw89ysvp6i/public_html/include/dbinfo.php:261
+Stack trace:
+#0 /home/ixkw89ysvp6i/public_html/action/checkout-login.php(55): ConnectDb->updateRow()
+#1 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/include/dbinfo.php on line 261
+[14-Apr-2026 14:51:19 UTC] PHP Warning:  include_once(header.php): Failed to open stream: No such file or directory in /home/ixkw89ysvp6i/public_html/action/checkout-login.php on line 2
+[14-Apr-2026 14:51:19 UTC] PHP Warning:  include_once(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ixkw89ysvp6i/public_html/action/checkout-login.php on line 2
+[14-Apr-2026 14:51:19 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "SITE_URL" in /home/ixkw89ysvp6i/public_html/action/checkout-login.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/ixkw89ysvp6i/public_html/action/checkout-login.php on line 3

@@ -1,0 +1,37 @@
+[20-Jun-2019 12:03:33 Europe/London] PHP Notice:  Undefined variable: DB_con in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php on line 8
+[20-Jun-2019 12:03:33 Europe/London] PHP Fatal error:  Call to a member function prepare() on null in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php on line 8
+[20-Jun-2019 12:03:57 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'user_postcode' cannot be null' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php:125
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php(125): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php on line 125
+[20-Jun-2019 12:11:47 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'primary_address' cannot be null' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php:125
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php(125): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php on line 125
+[20-Jun-2019 12:15:38 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'user_city' cannot be null' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php:125
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php(125): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/fdl-cust.php on line 125
+[20-Jun-2019 13:04:24 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[HY000]: General error: 2013 Lost connection to MySQL server during query' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php:16
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php(16): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php on line 16
+[20-Jun-2019 13:09:20 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[HY000]: General error: 1364 Field 'user_lname' doesn't have a default value' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php:117
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php(117): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php on line 117
+[20-Jun-2019 13:10:39 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[HY000]: General error: 2013 Lost connection to MySQL server during query' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php:16
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php(16): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/delivery-address.php on line 16
+[30-Aug-2019 11:17:37 Europe/London] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[HY000]: General error: 2013 Lost connection to MySQL server during query' in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/ordered-product.php:6
+Stack trace:
+#0 /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/ordered-product.php(6): PDOStatement->execute()
+#1 {main}
+  thrown in /home/alloro1234/public_html/theflowercorner.biz/fdlMigration/ordered-product.php on line 6
